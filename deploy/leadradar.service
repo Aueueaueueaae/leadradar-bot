@@ -1,0 +1,18 @@
+[Unit]
+Description=LeadRadar Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bot
+Group=bot
+WorkingDirectory=/opt/leadradar
+EnvironmentFile=/opt/leadradar/.env
+ExecStart=/opt/leadradar/.venv/bin/python bot.py
+Restart=always
+RestartSec=10
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target
