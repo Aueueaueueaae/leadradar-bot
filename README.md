@@ -46,7 +46,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Скопируйте `.env.example` в `.env` и вставьте токен:
+Создайте в корне проекта файл `.env` и вставьте токен:
 
 ```env
 BOT_TOKEN=123456789:AA...
@@ -86,7 +86,6 @@ python bot.py
 ```bash
 git clone https://github.com/Aueueaueueaae/leadradar-bot.git leadradar
 cd leadradar
-cp .env.example .env
 nano .env
 docker compose up -d --build
 docker compose logs -f
@@ -102,7 +101,6 @@ sudo git clone https://github.com/Aueueaueueaae/leadradar-bot.git /opt/leadradar
 sudo chown -R bot:bot /opt/leadradar
 sudo -u bot python3 -m venv /opt/leadradar/.venv
 sudo -u bot /opt/leadradar/.venv/bin/pip install -r /opt/leadradar/requirements.txt
-sudo -u bot cp /opt/leadradar/.env.example /opt/leadradar/.env
 sudo -u bot nano /opt/leadradar/.env
 sudo cp /opt/leadradar/deploy/leadradar.service /etc/systemd/system/
 sudo systemctl daemon-reload

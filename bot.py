@@ -58,7 +58,7 @@ async def main() -> None:
     settings = load_settings()
     if not settings.is_configured:
         log.error(
-            "Не задан BOT_TOKEN. Скопируйте .env.example в .env и вставьте токен от @BotFather."
+            "Не задан BOT_TOKEN. Создайте .env в папке бота и вставьте токен от @BotFather."
         )
         return
 
